@@ -14,9 +14,9 @@ epic: Фаза 2: свежая версия и первый запуск сам
 rank: 
 found_in: 20261015-live-checked-readme-0-3-x-1-eb34
 updated: 2026-11-30T08:31:27Z
-cod: value 4 · urgency 3 · risk 3 · size 2
-cod_by: Development lead · task 147d02eff95b
-cod_note: Второй выпуск фазы 2 к 11.12 (свежая библиотека для max и команда report); сам релиз мал, но ждёт 8235, 8720 и тег от владельца.
+cod: value 4 · urgency 3 · risk 2 · size 2
+cod_by: Development lead · task 5d2bc1b17394
+cod_note: Без релиза 6.13.0 и report не доходят до клиента (цель фазы 2 к 11.12); зависит от 8235 и 8720; типовой релиз по RELEASING.md, риск низкий.
 ---
 # Релиз 0.4.0 по RELEASING.md: библиотека 6.13.0, команда report и прогон владельца в README
 
