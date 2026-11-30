@@ -24,25 +24,32 @@ statement would show.
 
 ## Supported
 
-| Id | Institution | Kind in Orla |
-|---|---|---|
-| `hapoalim` | Bank Hapoalim | bank, **from your own computer**, after `trust` once (see below) |
-| `leumi` | Bank Leumi | bank |
-| `mizrahi` | Mizrahi Tefahot | bank |
-| `discount` | Discount Bank | bank |
-| `mercantile` | Mercantile Bank | bank |
-| `otsarHahayal` | Bank Otsar Hahayal | bank |
-| `union` | Union Bank | bank |
-| `beinleumi` | First International (Beinleumi) | bank |
-| `massad` | Bank Massad | bank |
-| `yahav` | Bank Yahav | bank |
-| `pagi` | Bank Pagi | bank |
-| `oneZero` | One Zero | bank, **from a terminal only**: it asks for a code at every login |
-| `isracard` | Isracard | card |
-| `amex` | American Express Israel | card |
-| `max` | Max | card |
-| `visaCal` | Visa Cal | card |
-| `beyahadBishvilha` | Beyahad Bishvilha | card (prepaid) |
+| Id | Institution | Kind in Orla | Live-checked |
+|---|---|---|---|
+| `hapoalim` | Bank Hapoalim | bank, **from your own computer**, after `trust` once (see below) | not yet |
+| `leumi` | Bank Leumi | bank | not yet |
+| `mizrahi` | Mizrahi Tefahot | bank | not yet |
+| `discount` | Discount Bank | bank | not yet |
+| `mercantile` | Mercantile Bank | bank | not yet |
+| `otsarHahayal` | Bank Otsar Hahayal | bank | not yet |
+| `union` | Union Bank | bank | not yet |
+| `beinleumi` | First International (Beinleumi) | bank | not yet |
+| `massad` | Bank Massad | bank | not yet |
+| `yahav` | Bank Yahav | bank | not yet |
+| `pagi` | Bank Pagi | bank | not yet |
+| `oneZero` | One Zero | bank, **from a terminal only**: it asks for a code at every login | not yet |
+| `isracard` | Isracard | card | not yet |
+| `amex` | American Express Israel | card | not yet |
+| `max` | Max | card | not yet |
+| `visaCal` | Visa Cal | card | not yet |
+| `beyahadBishvilha` | Beyahad Bishvilha | card (prepaid) | not yet |
+
+**Live-checked** is a run by a person with their own login, against the
+bank itself, that went through and matched the bank's site: the date, the
+version and where it ran. "not yet" means nobody has reported one; the
+program may well work there, but it has not been seen to. How to check one
+and send it back: [docs/live-check.md](docs/live-check.md), where the
+[Results](docs/live-check.md#results) table is kept.
 
 `orla-il-banks companies` prints the fields each one needs.
 
