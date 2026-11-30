@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-11-29 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-11-30 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -45,19 +45,18 @@ Score of 5 and the owner's note; the lowest first. Find why each low one went ba
 
 Work as a share of task time that was not «off» (owner: waits for the owner, including finished turns whose questions were open), per week from Monday, the latest first.
 
-| Department | 2026-11-23 | 2026-11-16 | 2026-11-09 | 2026-11-02 |
-|---|---|---|---|---|
-| development | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) | 99% (0.0553 h; owner 0%) |
-| product | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) | 0% (231 h; owner 0%) |
+| Department | 2026-11-23 | 2026-11-16 | 2026-11-09 |
+|---|---|---|---|
+| development | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
+| product | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) |
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 29.11 05:17
+- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 30.11 05:27
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 29.11 05:52
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 29.11 05:55
+- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 29.11 14:01
 
 ## Quality by agent and model
 
@@ -90,16 +89,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1585 | 2% | 0% | — | — | 2% (291) |
-| Same subscription | 1 | 1034 | 2% | 0% | — | — | 1% (157) |
-| Same subscription | 2–3 | 884 | 2% | 0% | — | — | 3% (228) |
-| Same Mac | 0 | 1361 | 2% | 0% | — | — | 2% (249) |
-| Same Mac | 1 | 1004 | 2% | 0% | — | — | 3% (165) |
-| Same Mac | 2–3 | 1014 | 2% | 0% | — | — | 2% (230) |
-| Same Mac | 4–7 | 124 | 1% | 0% | — | — | 3% (32) |
-| Same agent | 0 | 985 | 2% | 0% | — | — | 4% (180) |
-| Same agent | 1 | 311 | 1% | 0% | — | — | 0% (60) |
-| Same agent | 2–3 | 158 | 1% | 0% | — | — | 2% (40) |
+| Same subscription | 0 | 1571 | 2% | 0% | — | — | 3% (277) |
+| Same subscription | 1 | 1028 | 2% | 0% | — | — | 1% (155) |
+| Same subscription | 2–3 | 873 | 2% | 0% | — | — | 3% (228) |
+| Same Mac | 0 | 1380 | 3% | 0% | — | — | 2% (241) |
+| Same Mac | 1 | 990 | 2% | 0% | — | — | 2% (161) |
+| Same Mac | 2–3 | 985 | 2% | 0% | — | — | 2% (228) |
+| Same Mac | 4–7 | 117 | 1% | 0% | — | — | 3% (30) |
+| Same agent | 0 | 933 | 2% | 0% | — | — | 5% (172) |
+| Same agent | 1 | 294 | 1% | 0% | — | — | 0% (55) |
+| Same agent | 2–3 | 151 | 1% | 0% | — | — | 3% (38) |
 | Same agent | 4–7 | 8 | 0% | 0% | — | — | 0% (3) |
 
 
