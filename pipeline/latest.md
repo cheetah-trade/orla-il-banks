@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2026-11-30 04:17)
+# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2026-11-30 10:26)
 
-Window (UTC): 2026-11-23 03:17:40 – 2026-11-30 03:17:40, every run listed.
+Window (UTC): 2026-11-23 09:26:17 – 2026-11-30 09:26:17, every run listed.
 
 ## CI by workflow
 
@@ -8,6 +8,8 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
+| dco | 1 | 0 | 0 | 0% | 0 | 0.1 | 0.1 |
+| ci | 1 | 0 | 0 | 0% | 0 | 0.9 | 0.9 |
 | Dependabot Updates | 1 | 0 | 0 | 0% | 0 | 0.8 | 0.8 |
 
 ## Where it fails (jobs of recent failed runs)
@@ -31,4 +33,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 0 without bots (0 by bots left out); to merge, bots excluded: not measured.
-- Open (not drafts): 4; oldest: #12 On Windows the browser profile is private by its ACL; release 0.3.2 (37.4 d); #14 Bump actions/setup-node from 7.0.0 to 7.1.0 (28.3 d); #15 Bump israeli-bank-scrapers from 6.12.2 to 6.13.0 (24.3 d); #16 Bump @puppeteer/browsers from 2.13.2 to 3.2.7 (10.3 d).
+- Open (not drafts): 4; oldest: #12 On Windows the browser profile is private by its ACL; release 0.3.2 (37.6 d); #14 Bump actions/setup-node from 7.0.0 to 7.1.0 (28.6 d); #15 Bump israeli-bank-scrapers from 6.12.2 to 6.13.0 (24.6 d); #16 Bump @puppeteer/browsers from 2.13.2 to 3.2.7 (10.6 d).
