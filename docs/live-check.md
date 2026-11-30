@@ -96,7 +96,10 @@ since banks lock a login after a few failures.
 ## Results
 
 Updated from the reports. A bank counts as live-checked when steps 2 to 4 went
-through and checks 1 to 3 are yes.
+through and checks 1 to 3 are yes. The README's Supported table repeats the
+Live-checked cell word for word (`npm test` holds them equal), so a report
+changes both. A mark holds for the israeli-bank-scrapers version it ran on:
+when a release raises it, a bank its notes change is "not yet" again.
 
 | Id | Institution | Live-checked (date, version, where) | Notes |
 |---|---|---|---|
