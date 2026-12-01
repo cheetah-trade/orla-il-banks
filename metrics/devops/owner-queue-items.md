@@ -55,3 +55,4 @@ target:
 2026-11-28 5 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
 2026-11-29 5 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
 2026-11-30 5 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
+2026-12-01 8 Task Floor: Inbox, asks, backlog, artifacts, linked pull requests · Task Floor
