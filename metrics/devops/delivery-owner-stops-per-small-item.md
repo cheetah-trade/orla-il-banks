@@ -1,0 +1,8 @@
+---
+type: metric
+name: Delivery: owner stops per small item
+unit: 
+better: down
+target: 
+---
+2026-12-01 0 Task Floor: Inbox decisions and design decisions per backlog item · Task Floor
