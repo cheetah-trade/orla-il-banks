@@ -8,3 +8,4 @@ target:
 2026-12-01 0 Task Floor: Inbox decisions and design decisions per backlog item · Task Floor
 2026-12-02 0 Task Floor: Inbox decisions and design decisions per backlog item · Task Floor
 2026-12-03 0 Task Floor: Inbox decisions and design decisions per backlog item · Task Floor
+2026-12-04 0 Task Floor: Inbox decisions and design decisions per backlog item · Task Floor
