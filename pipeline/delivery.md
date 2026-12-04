@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-12-03 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-12-04 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -6,21 +6,22 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | 0 | | | | | | | | | | | | | |
+| Product lead | 1 | 2k | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
+| **All** | 1 | 2k | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
 
 ## Last 7 days
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Product lead | 4 | 53k | 0 | 0 | — | — | — | 0 / 0 / 0 / 4 | 0 | 0 | — | — | 0% | — |
+| Product lead | 4 | 52k | 0 | 0 | — | — | — | 0 / 0 / 0 / 4 | 0 | 0 | — | — | 0% | — |
 | Development lead | 3 | 38k | 1 | 0 | — | — | — | 0 / 0 / 1 / 2 | 1 (status checks 1) | 0 | — | — | 33% | — |
 | Artifact steward | 1 | 3k | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
 | Backlog steward | 1 | 3k | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
-| **All** | 9 | 97k | 1 | 0 | — | — | — | 0 / 0 / 1 / 8 | 1 (status checks 1) | 0 | — | — | 11% | — |
+| **All** | 9 | 96k | 1 | 0 | — | — | — | 0 / 0 / 1 / 8 | 1 (status checks 1) | 0 | — | — | 11% | — |
 
 ## Outcomes over 30 days
 
-Merged 0, reverted 0, hotfixes 0: change failure —, rework 18% (3 of 17 finished), time to restore median —.
+Merged 0, reverted 0, hotfixes 0: change failure —, rework 17% (3 of 18 finished), time to restore median —.
 
 ## Context compactions by model and effort
 
@@ -28,7 +29,7 @@ Runs ended in the last 7 days; a long run has 46 turns or more. A compaction dro
 
 | Model | Effort | Runs | Compactions | Per run | Runs compacted | Long runs | Per long run |
 |---|---|---|---|---|---|---|---|
-| claude-opus-5-5 | high | 19 | 0 | 0 | 0 | 0 | — |
+| claude-opus-5-5 | high | 18 | 0 | 0 | 0 | 0 | — |
 | claude-sonnet-5-5 | low | 1 | 0 | 0 | 0 | 0 | — |
 
 ## Runaway runs
@@ -49,20 +50,18 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 | Department | 2026-11-30 | 2026-11-23 | 2026-11-16 | 2026-11-09 |
 |---|---|---|---|---|
-| development | 0% (69 h; owner 99%) | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
-| product | 1% (16.6 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) |
+| development | 0% (93 h; owner 100%) | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
+| product | 2% (16.6 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) |
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 03.12 05:53
+- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 04.12 05:50
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
-- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 03.12 00:02
-- offline: «Anton MacBook Pro Old» (member-6d504cb7): Anton MacBook Pro Old silent since 03.12 05:49
-- offline: «Anton Mac Mini» (member-70ee94bc): Anton Mac Mini silent since 02.12 16:08
+- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 04.12 02:28
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 03.12 05:17
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 03.12 05:57
+- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 04.12 03:39
+- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 04.12 05:24
 
 ## Quality by agent and model
 
@@ -82,13 +81,13 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 16 | 0% | 0% | — | — | 0% (6) |
+| Same subscription | 0 | 17 | 0% | 0% | — | — | 0% (7) |
 | Same subscription | 1 | 12 | 0% | 0% | — | — | 0% (4) |
 | Same subscription | 2–3 | 10 | 0% | 0% | — | — | 0% (3) |
-| Same Mac | 0 | 24 | 0% | 0% | — | — | 0% (9) |
+| Same Mac | 0 | 25 | 0% | 0% | — | — | 0% (10) |
 | Same Mac | 1 | 9 | 0% | 0% | — | — | 0% (2) |
 | Same Mac | 2–3 | 5 | 0% | 0% | — | — | 0% (2) |
-| Same agent | 0 | 23 | 0% | 0% | — | — | 0% (7) |
+| Same agent | 0 | 24 | 0% | 0% | — | — | 0% (8) |
 | Same agent | 1 | 8 | 0% | 0% | — | — | 0% (2) |
 | Same agent | 2–3 | 6 | 0% | 0% | — | — | 0% (3) |
 | Same agent | 4–7 | 1 | 0% | 0% | — | — | 0% (1) |
@@ -97,16 +96,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1624 | 2% | 0% | — | — | 3% (300) |
-| Same subscription | 1 | 1015 | 2% | 0% | — | — | 1% (154) |
-| Same subscription | 2–3 | 883 | 2% | 0% | — | — | 3% (233) |
-| Same Mac | 0 | 1459 | 2% | 0% | — | — | 2% (272) |
-| Same Mac | 1 | 994 | 2% | 0% | — | — | 2% (164) |
-| Same Mac | 2–3 | 978 | 2% | 0% | — | — | 2% (223) |
+| Same subscription | 0 | 1678 | 2% | 0% | — | — | 2% (328) |
+| Same subscription | 1 | 1054 | 2% | 0% | — | — | 2% (163) |
+| Same subscription | 2–3 | 892 | 2% | 0% | — | — | 3% (231) |
+| Same Mac | 0 | 1518 | 2% | 0% | — | — | 2% (294) |
+| Same Mac | 1 | 1030 | 2% | 0% | — | — | 2% (176) |
+| Same Mac | 2–3 | 985 | 2% | 0% | — | — | 3% (224) |
 | Same Mac | 4–7 | 91 | 1% | 0% | — | — | 4% (28) |
-| Same agent | 0 | 953 | 2% | 0% | — | — | 4% (185) |
-| Same agent | 1 | 290 | 0% | 0% | — | — | 2% (53) |
-| Same agent | 2–3 | 151 | 1% | 0% | — | — | 2% (40) |
+| Same agent | 0 | 981 | 2% | 0% | — | — | 4% (201) |
+| Same agent | 1 | 301 | 0% | 0% | — | — | 2% (62) |
+| Same agent | 2–3 | 157 | 1% | 0% | — | — | 6% (36) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
@@ -116,7 +115,7 @@ Runs ended in the last 7 days, each once, as the hub noted them.
 
 | Agent | Model | Effort | Runs | Output tokens |
 |---|---|---|---|---|
-| Product lead | claude-opus-5-5 | high | 10 | 50k |
+| Product lead | claude-opus-5-5 | high | 9 | 48k |
 | Development lead | claude-opus-5-5 | high | 7 | 29k |
 | Artifact steward | claude-opus-5-5 | high | 1 | 3k |
 | Backlog steward | claude-opus-5-5 | high | 1 | 3k |
