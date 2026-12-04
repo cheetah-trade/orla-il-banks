@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2026-12-04 03:22)
+# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2026-12-04 09:42)
 
-Window (UTC): 2026-11-27 02:22:28 – 2026-12-04 02:22:28, every run listed.
+Window (UTC): 2026-11-27 08:42:41 – 2026-12-04 08:42:41, every run listed.
 
 ## CI by workflow
 
@@ -33,4 +33,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 0 without bots (0 by bots left out); to merge, bots excluded: not measured.
-- Open (not drafts): 5; oldest: #12 On Windows the browser profile is private by its ACL; release 0.3.2 (41.4 d); #14 Bump actions/setup-node from 7.0.0 to 7.1.0 (32.3 d); #15 Bump israeli-bank-scrapers from 6.12.2 to 6.13.0 (28.3 d); #18 Bump @puppeteer/browsers from 2.13.2 to 3.3.0 (0.2 d); #19 Bump @types/node from 22.20.5 to 22.20.7 (0.2 d).
+- Open (not drafts): 5; oldest: #12 On Windows the browser profile is private by its ACL; release 0.3.2 (41.6 d); #14 Bump actions/setup-node from 7.0.0 to 7.1.0 (32.5 d); #15 Bump israeli-bank-scrapers from 6.12.2 to 6.13.0 (28.5 d); #18 Bump @puppeteer/browsers from 2.13.2 to 3.3.0 (0.4 d); #19 Bump @types/node from 22.20.5 to 22.20.7 (0.4 d).
