@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-12-05 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-12-06 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -6,8 +6,7 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Product lead | 2 | 14k | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
-| **All** | 2 | 14k | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
+| — | 0 | | | | | | | | | | | | | |
 
 ## Last 7 days
 
@@ -50,15 +49,16 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 | Department | 2026-11-30 | 2026-11-23 | 2026-11-16 | 2026-11-09 |
 |---|---|---|---|---|
-| development | 0% (117 h; owner 100%) | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
+| development | 0% (141 h; owner 100%) | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
 | product | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) |
 
 ## What hangs now
 
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
+- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 06.12 05:20
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 05.12 05:07
+- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 06.12 05:22
 
 ## Quality by agent and model
 
@@ -93,16 +93,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1676 | 2% | 0% | — | — | 3% (343) |
-| Same subscription | 1 | 946 | 3% | 0% | — | — | 3% (158) |
-| Same subscription | 2–3 | 850 | 2% | 0% | — | — | 3% (230) |
-| Same Mac | 0 | 1563 | 2% | 0% | — | — | 2% (318) |
-| Same Mac | 1 | 911 | 3% | 0% | — | — | 3% (173) |
-| Same Mac | 2–3 | 912 | 2% | 0% | — | — | 3% (219) |
-| Same Mac | 4–7 | 86 | 1% | 0% | — | — | 5% (21) |
-| Same agent | 0 | 923 | 2% | 0% | — | — | 4% (206) |
-| Same agent | 1 | 276 | 1% | 0% | — | — | 2% (58) |
-| Same agent | 2–3 | 140 | 1% | 0% | — | — | 8% (26) |
+| Same subscription | 0 | 1647 | 2% | 0% | — | — | 3% (328) |
+| Same subscription | 1 | 788 | 3% | 0% | — | — | 3% (128) |
+| Same subscription | 2–3 | 682 | 2% | 0% | — | — | 2% (200) |
+| Same Mac | 0 | 1606 | 2% | 0% | — | — | 3% (307) |
+| Same Mac | 1 | 766 | 4% | 0% | — | — | 4% (142) |
+| Same Mac | 2–3 | 675 | 2% | 0% | — | — | 2% (189) |
+| Same Mac | 4–7 | 70 | 1% | 0% | — | — | 6% (18) |
+| Same agent | 0 | 693 | 3% | 0% | — | — | 3% (176) |
+| Same agent | 1 | 154 | 1% | 0% | — | — | 3% (36) |
+| Same agent | 2–3 | 89 | 1% | 0% | — | — | 7% (15) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
