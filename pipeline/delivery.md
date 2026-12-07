@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-12-06 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-12-07 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -47,18 +47,17 @@ Score of 5 and the owner's note; the lowest first. Find why each low one went ba
 
 Work as a share of task time that was not «off» (owner: waits for the owner, including finished turns whose questions were open), per week from Monday, the latest first.
 
-| Department | 2026-11-30 | 2026-11-23 | 2026-11-16 | 2026-11-09 |
+| Department | 2026-12-07 | 2026-11-30 | 2026-11-23 | 2026-11-16 |
 |---|---|---|---|---|
-| development | 0% (141 h; owner 100%) | — | 0% (36.6 h; owner 0%) | 0% (63 h; owner 0%) |
-| product | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) | 0% (636 h; owner 0%) |
+| development | 0% (6.01 h; owner 100%) | 0% (159 h; owner 100%) | — | 0% (36.6 h; owner 0%) |
+| product | — | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) |
 
 ## What hangs now
 
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
-- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 06.12 05:20
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 06.12 05:22
+- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 07.12 05:17
 
 ## Quality by agent and model
 
@@ -80,11 +79,11 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 |---|---|---|---|---|---|---|---|
 | Same subscription | 0 | 19 | 0% | 0% | — | — | 0% (7) |
 | Same subscription | 1 | 12 | 0% | 0% | — | — | 0% (4) |
-| Same subscription | 2–3 | 11 | 0% | 0% | — | — | 0% (3) |
+| Same subscription | 2–3 | 10 | 0% | 0% | — | — | 0% (3) |
 | Same Mac | 0 | 28 | 0% | 0% | — | — | 0% (10) |
 | Same Mac | 1 | 9 | 0% | 0% | — | — | 0% (2) |
-| Same Mac | 2–3 | 5 | 0% | 0% | — | — | 0% (2) |
-| Same agent | 0 | 26 | 0% | 0% | — | — | 0% (8) |
+| Same Mac | 2–3 | 4 | 0% | 0% | — | — | 0% (2) |
+| Same agent | 0 | 25 | 0% | 0% | — | — | 0% (8) |
 | Same agent | 1 | 9 | 0% | 0% | — | — | 0% (2) |
 | Same agent | 2–3 | 6 | 0% | 0% | — | — | 0% (3) |
 | Same agent | 4–7 | 1 | 0% | 0% | — | — | 0% (1) |
@@ -93,16 +92,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1647 | 2% | 0% | — | — | 3% (328) |
-| Same subscription | 1 | 788 | 3% | 0% | — | — | 3% (128) |
-| Same subscription | 2–3 | 682 | 2% | 0% | — | — | 2% (200) |
-| Same Mac | 0 | 1606 | 2% | 0% | — | — | 3% (307) |
-| Same Mac | 1 | 766 | 4% | 0% | — | — | 4% (142) |
-| Same Mac | 2–3 | 675 | 2% | 0% | — | — | 2% (189) |
-| Same Mac | 4–7 | 70 | 1% | 0% | — | — | 6% (18) |
-| Same agent | 0 | 693 | 3% | 0% | — | — | 3% (176) |
-| Same agent | 1 | 154 | 1% | 0% | — | — | 3% (36) |
-| Same agent | 2–3 | 89 | 1% | 0% | — | — | 7% (15) |
+| Same subscription | 0 | 1622 | 3% | 0% | — | — | 4% (330) |
+| Same subscription | 1 | 825 | 4% | 0% | — | — | 3% (156) |
+| Same subscription | 2–3 | 701 | 2% | 0% | — | — | 2% (230) |
+| Same Mac | 0 | 1612 | 2% | 0% | — | — | 3% (318) |
+| Same Mac | 1 | 813 | 4% | 0% | — | — | 4% (162) |
+| Same Mac | 2–3 | 654 | 2% | 0% | — | — | 2% (218) |
+| Same Mac | 4–7 | 69 | 1% | 0% | — | — | 6% (18) |
+| Same agent | 0 | 645 | 3% | 0% | — | — | 3% (198) |
+| Same agent | 1 | 133 | 2% | 0% | — | — | 3% (36) |
+| Same agent | 2–3 | 96 | 1% | 0% | — | — | 4% (28) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
