@@ -14,6 +14,7 @@ epic: Фаза 2: свежая версия и первый запуск сам
 rank: 
 found_in: 20261015-live-checked-readme-0-3-x-1-eb34
 updated: 2026-11-30T08:31:27Z
+stale: Untouched since 30 Nov: approve it or drop it
 cod: value 4 · urgency 3 · risk 2 · size 2
 cod_by: Development lead · task 5d2bc1b17394
 cod_note: Без релиза 6.13.0 и report не доходят до клиента (цель фазы 2 к 11.12); зависит от 8235 и 8720; типовой релиз по RELEASING.md, риск низкий.
