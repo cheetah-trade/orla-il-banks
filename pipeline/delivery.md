@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-12-11 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-12-12 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -13,8 +13,8 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Product lead | 2 | 14k | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
-| **All** | 2 | 14k | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
+| Product lead | 2 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
+| **All** | 2 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
 
 ## Outcomes over 30 days
 
@@ -24,9 +24,7 @@ Merged 0, reverted 0, hotfixes 0: change failure —, rework 7% (1 of 14 finishe
 
 Runs ended in the last 7 days; a long run has 46 turns or more. A compaction drops most of the context and the run goes on from a summary and its anchor.
 
-| Model | Effort | Runs | Compactions | Per run | Runs compacted | Long runs | Per long run |
-|---|---|---|---|---|---|---|---|
-| claude-opus-5-5 | high | 3 | 0 | 0 | 0 | 0 | — |
+- No run counted yet.
 
 ## Runaway runs
 
@@ -46,24 +44,23 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 | Department | 2026-12-07 | 2026-11-30 | 2026-11-23 | 2026-11-16 |
 |---|---|---|---|---|
-| development | 0% (102 h; owner 100%) | 0% (159 h; owner 100%) | — | 0% (36.6 h; owner 0%) |
-| product | 0% (40 h; owner 0%) | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) |
+| development | 0% (126 h; owner 100%) | 0% (159 h; owner 100%) | — | 0% (36.6 h; owner 0%) |
+| product | 0% (42.9 h; owner 0%) | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) | 0% (156 h; owner 1%) |
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 10.12 13:30
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
+- offline: «Anton MacBook Pro Old» (member-6d504cb7): Anton MacBook Pro Old silent since 12.12 04:35
+- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 12.12 05:57
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 11.12 05:38
+- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 12.12 05:01
 
 ## Quality by agent and model
 
 The owner's ratings, grade verdicts, the claims judge and the Academy on real work, per model the run used; each figure with its sample (n). Small samples and harder tasks mislead: a report, not a routing rule.
 
-| Agent | Model | Rating (n) | As is (n) | Claims checked: confirmed / unseen / contradicted | Exams: score (n) |
-|---|---|---|---|---|---|
-| Product lead | claude-opus-5-5 | — | — | 2: 1 / 0 / 0 | — |
+- Nothing measured yet.
 
 ## Quality under load
 
@@ -86,16 +83,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1741 | 3% | 0% | — | — | 4% (409) |
-| Same subscription | 1 | 758 | 4% | 0% | — | — | 5% (164) |
-| Same subscription | 2–3 | 485 | 2% | 0% | — | — | 1% (205) |
-| Same Mac | 0 | 1819 | 3% | 0% | — | — | 4% (416) |
-| Same Mac | 1 | 756 | 5% | 0% | — | — | 5% (172) |
-| Same Mac | 2–3 | 405 | 2% | 0% | — | — | 2% (189) |
+| Same subscription | 0 | 1802 | 3% | 0% | — | — | 4% (446) |
+| Same subscription | 1 | 752 | 4% | 0% | — | — | 5% (175) |
+| Same subscription | 2–3 | 447 | 2% | 0% | — | — | 1% (205) |
+| Same Mac | 0 | 1874 | 3% | 0% | — | — | 4% (449) |
+| Same Mac | 1 | 754 | 5% | 0% | — | — | 5% (187) |
+| Same Mac | 2–3 | 369 | 2% | 0% | — | — | 2% (189) |
 | Same Mac | 4–7 | 4 | 0% | 0% | — | — | 0% (1) |
-| Same agent | 0 | 712 | 2% | 0% | — | — | 3% (243) |
-| Same agent | 1 | 124 | 2% | 0% | — | — | 5% (37) |
-| Same agent | 2–3 | 68 | 0% | 0% | — | — | 5% (22) |
+| Same agent | 0 | 754 | 2% | 0% | — | — | 3% (256) |
+| Same agent | 1 | 133 | 2% | 0% | — | — | 5% (41) |
+| Same agent | 2–3 | 69 | 0% | 0% | — | — | 4% (25) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
@@ -103,9 +100,7 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 Runs ended in the last 7 days, each once, as the hub noted them.
 
-| Agent | Model | Effort | Runs | Output tokens |
-|---|---|---|---|---|
-| Product lead | claude-opus-5-5 | high | 3 | 7k |
+- No run counted yet.
 ## Owner stops per backlog item
 
 Decisions you made for one item (cards and design decisions), items done in the last 14 days against the 14 before; a large item counts with its slices.
