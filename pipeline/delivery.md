@@ -1,4 +1,4 @@
-# Delivery of orla-il-banks (counted 2026-12-17 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-il-banks (counted 2026-12-18 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -12,8 +12,8 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Product lead | 2 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
-| **All** | 2 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 2 | 0 | 0 | — | — | 0% | — |
+| Product lead | 1 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
+| **All** | 1 | 0 | 0 | 0 | — | — | — | 0 / 0 / 0 / 1 | 0 | 0 | — | — | 0% | — |
 
 ## Outcomes over 30 days
 
@@ -43,16 +43,16 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 | Department | 2026-12-14 | 2026-12-07 | 2026-11-30 | 2026-11-23 |
 |---|---|---|---|---|
-| development | 0% (78 h; owner 100%) | 0% (168 h; owner 100%) | 0% (159 h; owner 100%) | — |
+| development | 0% (102 h; owner 100%) | 0% (168 h; owner 100%) | 0% (159 h; owner 100%) | — |
 | product | — | 0% (42.9 h; owner 0%) | 1% (23.5 h; owner 0%) | 5% (2.14 h; owner 93%) |
 
 ## What hangs now
 
+- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 18.12 05:56
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
-- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 17.12 05:30
+- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 18.12 05:53
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 17.12 05:51
 
 ## Quality by agent and model
 
@@ -66,14 +66,13 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 19 | 0% | 0% | — | — | 0% (7) |
-| Same subscription | 1 | 12 | 0% | 0% | — | — | 0% (4) |
-| Same subscription | 2–3 | 8 | 0% | 0% | — | — | 0% (1) |
-| Same Mac | 0 | 28 | 0% | 0% | — | — | 0% (10) |
-| Same Mac | 1 | 9 | 0% | 0% | — | — | 0% (2) |
-| Same Mac | 2–3 | 2 | 0% | 0% | — | — | — |
-| Same agent | 0 | 24 | 0% | 0% | — | — | 0% (7) |
-| Same agent | 1 | 9 | 0% | 0% | — | — | 0% (2) |
+| Same subscription | 0 | 18 | 0% | 0% | — | — | 0% (7) |
+| Same subscription | 1 | 9 | 0% | 0% | — | — | 0% (4) |
+| Same subscription | 2–3 | 6 | 0% | 0% | — | — | 0% (1) |
+| Same Mac | 0 | 27 | 0% | 0% | — | — | 0% (10) |
+| Same Mac | 1 | 6 | 0% | 0% | — | — | 0% (2) |
+| Same agent | 0 | 20 | 0% | 0% | — | — | 0% (7) |
+| Same agent | 1 | 7 | 0% | 0% | — | — | 0% (2) |
 | Same agent | 2–3 | 5 | 0% | 0% | — | — | 0% (2) |
 | Same agent | 4–7 | 1 | 0% | 0% | — | — | 0% (1) |
 
@@ -81,15 +80,15 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 2207 | 3% | 0% | — | — | 3% (526) |
-| Same subscription | 1 | 842 | 4% | 0% | — | — | 6% (212) |
-| Same subscription | 2–3 | 377 | 2% | 0% | — | — | 1% (180) |
-| Same Mac | 0 | 2304 | 2% | 0% | — | — | 3% (540) |
-| Same Mac | 1 | 835 | 5% | 0% | — | — | 6% (215) |
-| Same Mac | 2–3 | 283 | 2% | 0% | — | — | 1% (162) |
+| Same subscription | 0 | 2265 | 3% | 0% | — | — | 4% (529) |
+| Same subscription | 1 | 813 | 4% | 0% | — | — | 6% (186) |
+| Same subscription | 2–3 | 244 | 1% | 0% | — | — | 1% (76) |
+| Same Mac | 0 | 2367 | 2% | 0% | — | — | 3% (547) |
+| Same Mac | 1 | 802 | 4% | 0% | — | — | 7% (185) |
+| Same Mac | 2–3 | 149 | 1% | 0% | — | — | 2% (58) |
 | Same Mac | 4–7 | 4 | 0% | 0% | — | — | 0% (1) |
-| Same agent | 0 | 816 | 2% | 0% | — | — | 3% (280) |
-| Same agent | 1 | 127 | 2% | 0% | — | — | 9% (35) |
+| Same agent | 0 | 804 | 2% | 0% | — | — | 3% (271) |
+| Same agent | 1 | 123 | 2% | 0% | — | — | 9% (33) |
 | Same agent | 2–3 | 66 | 0% | 0% | — | — | 4% (23) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
