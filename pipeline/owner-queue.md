@@ -1,28 +1,28 @@
-# Owner queue of orla-il-banks (counted 2026-12-17 06:00 from Task Floor's records; counts only)
+# Owner queue of orla-il-banks (counted 2026-12-18 06:00 from Task Floor's records; counts only)
 
 Everything that waits for the owner's decision. A signal only: nothing is held or delayed by it. Pull request waits to merge and the owner's nudges are in the Delivery report.
 
 | Department | Items | Oldest h | Inbox questions | Knowledge proposals | Open asks | Proposed backlog items | Draft artifacts | Open pull requests | Promotions | Other Inbox items |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Разработка | 5 | 1423 | 1 | 0 | 0 | 3 | 0 | 1 | 0 | 0 |
-| Продукт | 2 | 1423 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
-| No department | 1 | 69 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| **All** | 8 | 1423 | 1 | 0 | 0 | 4 | 1 | 1 | 0 | 1 |
+| Разработка | 5 | 1447 | 1 | 0 | 0 | 3 | 0 | 1 | 0 | 0 |
+| Продукт | 2 | 1447 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |
+| No department | 1 | 93 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| **All** | 8 | 1447 | 1 | 0 | 0 | 4 | 1 | 1 | 0 | 1 |
 
 Oldest: Proposed backlog items: Поднять israeli-bank-scrapers до актуальной версии по RELEASING.md.
-Organisation and house (not tied to a project): 81 items (inbox questions 2, other inbox items 79); oldest 1119.9 h (Other Inbox items: Разбор журналов за неделю: находок 1).
-All projects: 674 items (inbox questions 115, knowledge proposals 211, proposed backlog items 77, draft artifacts 48, open pull requests 14, promotions 8, other inbox items 201); oldest 1615.0 h (Proposed backlog items: taskfloor.xyz/roadmap page and Pages Functions).
-With the knowledge curator, not the owner's yet: 106 lessons.
+Organisation and house (not tied to a project): 81 items (inbox questions 2, other inbox items 79); oldest 1143.9 h (Other Inbox items: Разбор журналов за неделю: находок 1).
+All projects: 686 items (inbox questions 125, knowledge proposals 211, proposed backlog items 78, draft artifacts 48, open pull requests 13, promotions 8, other inbox items 203); oldest 1639.0 h (Proposed backlog items: taskfloor.xyz/roadmap page and Pages Functions).
+With the knowledge curator, not the owner's yet: 237 lessons.
 Reversible questions answered on the owner's silence, last 7 days: 0; the owner changed 0 of them (not counted as the owner's decisions).
 
 ## Owner decisions per day
 
 | Date | Decisions | Inbox | asks | backlog | artifacts | pull requests |
 |---|---|---|---|---|---|---|
-| 2026-12-11 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-12 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-13 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-14 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-15 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-16 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-17 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 2026-12-18 | 0 | 0 | 0 | 0 | 0 | 0 |
