@@ -4,6 +4,9 @@ name: Open pull requests
 unit: 
 better: down
 target: 
+every: 1
+window: 0
+closes: 0
 ---
 2026-10-11 3 GitHub Actions and pull requests · Task Floor
 2026-10-12 3 GitHub Actions and pull requests · Task Floor
@@ -66,3 +69,4 @@ target:
 2026-12-08 5 GitHub Actions and pull requests · Task Floor
 2026-12-09 5 GitHub Actions and pull requests · Task Floor
 2026-12-10 5 GitHub Actions and pull requests · Task Floor
+2027-01-01 5 GitHub Actions and pull requests · Task Floor

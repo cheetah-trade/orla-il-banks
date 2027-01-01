@@ -4,6 +4,9 @@ name: Failing tests, distinct
 unit: 
 better: down
 target: 
+every: 1
+window: 7
+closes: 0
 ---
 2026-10-11 0 GitHub Actions and pull requests · Task Floor
 2026-10-12 0 GitHub Actions and pull requests · Task Floor
@@ -66,3 +69,4 @@ target:
 2026-12-08 0 GitHub Actions and pull requests · Task Floor
 2026-12-09 0 GitHub Actions and pull requests · Task Floor
 2026-12-10 0 GitHub Actions and pull requests · Task Floor
+2027-01-01 0 GitHub Actions and pull requests · Task Floor
