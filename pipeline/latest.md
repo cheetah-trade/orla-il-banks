@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2027-01-01 22:41)
+# Pipeline of cheetah-trade/orla-il-banks, last 7 days (collected 2027-01-01 23:00)
 
-Window (UTC): 2026-12-25 21:41:08 – 2027-01-01 21:41:08, every run listed.
+Window (UTC): 2026-12-25 22:00:52 – 2027-01-01 22:00:52, every run listed.
 
 ## CI by workflow
 
